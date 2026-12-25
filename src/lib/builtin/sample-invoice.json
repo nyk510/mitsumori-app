@@ -1,0 +1,320 @@
+{
+  "name": "見本: 請求書 (標準)",
+  "layout": {
+    "paper": "portrait",
+    "font": "gothic",
+    "elements": [
+      {
+        "type": "text",
+        "x": 20,
+        "y": 15,
+        "w": 170,
+        "h": 12,
+        "text": "御 請 求 書",
+        "size": 20,
+        "bold": true,
+        "align": "center",
+        "color": "#1f3a4d"
+      },
+      {
+        "type": "rect",
+        "x": 20,
+        "y": 28,
+        "w": 170,
+        "h": 0,
+        "stroke": 0.5,
+        "color": "#1f3a4d"
+      },
+      {
+        "type": "text",
+        "x": 20,
+        "y": 34,
+        "w": 95,
+        "h": 8,
+        "text": "{{宛先}} {{敬称}}",
+        "size": 14,
+        "bold": true
+      },
+      {
+        "type": "rect",
+        "x": 20,
+        "y": 43,
+        "w": 95,
+        "h": 0,
+        "stroke": 0.2,
+        "color": "#7a8691"
+      },
+      {
+        "type": "text",
+        "x": 20,
+        "y": 45,
+        "w": 95,
+        "h": 6,
+        "text": "{{担当者}} 様"
+      },
+      {
+        "type": "text",
+        "x": 130,
+        "y": 34,
+        "w": 60,
+        "h": 5.5,
+        "text": "請求番号：{{請求番号}}",
+        "size": 9.5,
+        "align": "right"
+      },
+      {
+        "type": "text",
+        "x": 130,
+        "y": 40,
+        "w": 60,
+        "h": 5.5,
+        "text": "請求日：{{請求日}}",
+        "size": 9.5,
+        "align": "right"
+      },
+      {
+        "type": "text",
+        "x": 130,
+        "y": 46,
+        "w": 60,
+        "h": 5.5,
+        "text": "お支払期限：{{支払期限}}",
+        "size": 9.5,
+        "align": "right"
+      },
+      {
+        "type": "text",
+        "x": 20,
+        "y": 56,
+        "w": 95,
+        "h": 6,
+        "text": "件名：{{件名}}",
+        "size": 11
+      },
+      {
+        "type": "text",
+        "x": 20,
+        "y": 63,
+        "w": 95,
+        "h": 6,
+        "text": "下記のとおりご請求申し上げます。",
+        "size": 10
+      },
+      {
+        "type": "text",
+        "x": 120,
+        "y": 57,
+        "w": 70,
+        "h": 7,
+        "text": "{{自社名}}",
+        "size": 12,
+        "bold": true,
+        "align": "right"
+      },
+      {
+        "type": "text",
+        "x": 120,
+        "y": 65,
+        "w": 70,
+        "h": 24,
+        "text": "{{自社郵便番号}}\n{{自社住所}}\nTEL {{自社電話番号}}\n登録番号 {{登録番号}}",
+        "size": 9,
+        "align": "right",
+        "valign": "top"
+      },
+      {
+        "type": "text",
+        "x": 20,
+        "y": 75,
+        "w": 45,
+        "h": 10,
+        "text": "ご請求金額 (税込)",
+        "size": 11,
+        "bold": true
+      },
+      {
+        "type": "text",
+        "x": 65,
+        "y": 75,
+        "w": 50,
+        "h": 10,
+        "text": "¥{{請求金額}}",
+        "size": 18,
+        "bold": true,
+        "align": "right",
+        "color": "#1f3a4d"
+      },
+      {
+        "type": "rect",
+        "x": 20,
+        "y": 86,
+        "w": 95,
+        "h": 0,
+        "stroke": 0.5,
+        "color": "#1f3a4d"
+      },
+      {
+        "type": "table",
+        "x": 20,
+        "y": 92,
+        "w": 170,
+        "h": 72,
+        "rows": 8,
+        "rowH": 8,
+        "headH": 8,
+        "size": 9.5,
+        "headBg": "#1f3a4d",
+        "headColor": "#ffffff",
+        "lines": "rows",
+        "lineColor": "#a8b2b9",
+        "stripe": "#f3f6f8",
+        "columns": [
+          {
+            "key": "No",
+            "label": "No",
+            "w": 9,
+            "align": "center"
+          },
+          {
+            "key": "品名",
+            "label": "品名",
+            "w": 72,
+            "align": "left"
+          },
+          {
+            "key": "数量",
+            "label": "数量",
+            "w": 16,
+            "align": "right"
+          },
+          {
+            "key": "単位",
+            "label": "単位",
+            "w": 13,
+            "align": "center"
+          },
+          {
+            "key": "単価",
+            "label": "単価",
+            "w": 23,
+            "align": "right"
+          },
+          {
+            "key": "税率",
+            "label": "税率",
+            "w": 13,
+            "align": "center"
+          },
+          {
+            "key": "金額",
+            "label": "金額",
+            "w": 24,
+            "align": "right"
+          }
+        ]
+      },
+      {
+        "type": "totals",
+        "x": 120,
+        "y": 166,
+        "w": 70,
+        "h": 24,
+        "size": 10.5,
+        "labelBg": "",
+        "lineColor": "#a8b2b9",
+        "boldLast": true,
+        "yen": true,
+        "lines": [
+          {
+            "key": "小計",
+            "label": "小計"
+          },
+          {
+            "key": "消費税",
+            "label": "消費税"
+          },
+          {
+            "key": "合計",
+            "label": "合計"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "x": 20,
+        "y": 168,
+        "w": 95,
+        "h": 12,
+        "text": "10%対象 {{10%対象額}}円 (消費税 {{10%消費税}}円)\n8%対象 {{8%対象額}}円 (消費税 {{8%消費税}}円)",
+        "size": 9,
+        "valign": "top"
+      },
+      {
+        "type": "text",
+        "x": 20,
+        "y": 210,
+        "w": 30,
+        "h": 6,
+        "text": "お振込先",
+        "bold": true
+      },
+      {
+        "type": "rect",
+        "x": 20,
+        "y": 217,
+        "w": 170,
+        "h": 22,
+        "stroke": 0.2,
+        "color": "#7a8691"
+      },
+      {
+        "type": "text",
+        "x": 22,
+        "y": 218.5,
+        "w": 166,
+        "h": 19,
+        "text": "{{振込先}}",
+        "size": 10,
+        "valign": "top"
+      },
+      {
+        "type": "text",
+        "x": 20,
+        "y": 240,
+        "w": 170,
+        "h": 5,
+        "text": "恐れ入りますが、振込手数料はご負担くださいますようお願いいたします。",
+        "size": 8.5,
+        "color": "#555555"
+      },
+      {
+        "type": "text",
+        "x": 20,
+        "y": 248,
+        "w": 30,
+        "h": 6,
+        "text": "備考",
+        "bold": true
+      },
+      {
+        "type": "rect",
+        "x": 20,
+        "y": 255,
+        "w": 170,
+        "h": 26,
+        "stroke": 0.2,
+        "color": "#7a8691"
+      },
+      {
+        "type": "text",
+        "x": 22,
+        "y": 256.5,
+        "w": 166,
+        "h": 23,
+        "text": "{{備考}}",
+        "size": 10,
+        "valign": "top"
+      }
+    ]
+  }
+}

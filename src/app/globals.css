@@ -1,0 +1,144 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans), "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Meiryo", "Noto Sans JP", sans-serif;
+  --font-mono: var(--font-geist-mono);
+  --font-heading: var(--font-sans);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-highlight-foreground: var(--highlight-foreground);
+  --color-highlight: var(--highlight);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  /* IKEA のサイトを手本にした配色: 白地にブルーを主役、イエローは差し色 */
+  --background: #ffffff;
+  --foreground: #111111;
+  --card: #ffffff;
+  --card-foreground: #111111;
+  --popover: #ffffff;
+  --popover-foreground: #111111;
+  --primary: #0058a3;
+  --primary-foreground: #ffffff;
+  --secondary: #e5f0fa;
+  --secondary-foreground: #004f93;
+  --muted: #f5f5f5;
+  --muted-foreground: #5f6368;
+  --accent: #e5f0fa;
+  --accent-foreground: #004f93;
+  --highlight: #ffdb00;
+  --highlight-foreground: #111111;
+  --destructive: #cc0008;
+  --border: #e2e4e7;
+  --input: #cdd2d8;
+  --ring: #0058a3;
+  --chart-1: #0058a3;
+  --chart-2: #ffdb00;
+  --chart-3: #5b9bd5;
+  --chart-4: #003e72;
+  --chart-5: #f2a900;
+  --radius: 0.75rem;
+  --sidebar: #f5f5f5;
+  --sidebar-foreground: #111111;
+  --sidebar-primary: #0058a3;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #e5f0fa;
+  --sidebar-accent-foreground: #004f93;
+  --sidebar-border: #e2e4e7;
+  --sidebar-ring: #0058a3;
+}
+
+.dark {
+  --background: #10161d;
+  --foreground: #f5f5f5;
+  --card: #18212b;
+  --card-foreground: #f5f5f5;
+  --popover: #18212b;
+  --popover-foreground: #f5f5f5;
+  --primary: #5aa9e6;
+  --primary-foreground: #06243f;
+  --secondary: #1d3147;
+  --secondary-foreground: #cfe4f7;
+  --muted: #1f2933;
+  --muted-foreground: #a3adb8;
+  --accent: #1d3147;
+  --accent-foreground: #cfe4f7;
+  --highlight: #ffdb00;
+  --highlight-foreground: #111111;
+  --destructive: #ff6b6f;
+  --border: oklch(1 0 0 / 12%);
+  --input: oklch(1 0 0 / 18%);
+  --ring: #5aa9e6;
+  --chart-1: #5aa9e6;
+  --chart-2: #ffdb00;
+  --chart-3: #9cc8ee;
+  --chart-4: #2f7fc4;
+  --chart-5: #f2a900;
+  --sidebar: #18212b;
+  --sidebar-foreground: #f5f5f5;
+  --sidebar-primary: #5aa9e6;
+  --sidebar-primary-foreground: #06243f;
+  --sidebar-accent: #1d3147;
+  --sidebar-accent-foreground: #cfe4f7;
+  --sidebar-border: oklch(1 0 0 / 12%);
+  --sidebar-ring: #5aa9e6;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  button:not(:disabled), [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  html {
+    @apply font-sans;
+  }
+  ::selection {
+    background: var(--highlight);
+    color: var(--highlight-foreground);
+  }
+}
